@@ -1,271 +1,271 @@
 # Star Tracker Report
 
-**2026-12-07** | Total: **88571 stars** | Change: **+131**
+**2026-12-08** | Total: **88623 stars** | Change: **+52**
 
-> Compared to snapshot from 2026-12-06
+> Compared to snapshot from 2026-12-07
 
 ## 📈 Star Trend
 
-![Star history from 2023-04-01 to 2026-12-07: 1 to 88571 stars](./charts/star-history.svg)
+![Star history from 2023-04-01 to 2026-12-08: 1 to 88623 stars](./charts/star-history.svg)
 
 ### By Repository
 
-![Stars per repository on 2026-12-07: dockur/windows with 54488 stars, dockur/macos with 21915 stars, vdsm/virtual-dsm with 4052 stars, dockur/windows-arm with 2283 stars, qemus/qemu with 2200 stars, dockur/samba with 844 stars, dockur/umbrel with 445 stars, dockur/proxmox with 343 stars, dockur/casa with 230 stars, dockur/tor with 230 stars](./charts/comparison.svg)
+![Stars per repository on 2026-12-08: dockur/windows with 54502 stars, dockur/macos with 21954 stars, vdsm/virtual-dsm with 4052 stars, dockur/windows-arm with 2282 stars, qemus/qemu with 2199 stars, dockur/samba with 844 stars, dockur/umbrel with 445 stars, dockur/proxmox with 343 stars, dockur/casa with 230 stars, dockur/tor with 230 stars](./charts/comparison.svg)
 
 <details>
 <summary>Individual Repository Charts</summary>
 
-#### dockur/windows: 54488 ★ (+5)
+#### dockur/windows: 54502 ★ (+14)
 
-![Star history of dockur/windows from 2024-01-15 to 2026-12-07: 13 to 54488 stars](./charts/dockur-windows.svg)
+![Star history of dockur/windows from 2024-01-15 to 2026-12-08: 13 to 54502 stars](./charts/dockur-windows.svg)
 
-#### dockur/macos: 21915 ★ (+117)
+#### dockur/macos: 21954 ★ (+39)
 
-![Star history of dockur/macos from 2024-06-03 to 2026-12-07: 8 to 21915 stars](./charts/dockur-macos.svg)
+![Star history of dockur/macos from 2024-06-03 to 2026-12-08: 7 to 21954 stars](./charts/dockur-macos.svg)
 
-#### vdsm/virtual-dsm: 4052 ★ (+3)
+#### vdsm/virtual-dsm: 4052 ★ (0)
 
-![Star history of vdsm/virtual-dsm from 2023-04-01 to 2026-12-07: 1 to 4052 stars](./charts/vdsm-virtual-dsm.svg)
+![Star history of vdsm/virtual-dsm from 2023-04-01 to 2026-12-08: 1 to 4052 stars](./charts/vdsm-virtual-dsm.svg)
 
-#### dockur/windows-arm: 2283 ★ (+1)
+#### dockur/windows-arm: 2282 ★ (-1)
 
-![Star history of dockur/windows-arm from 2024-02-05 to 2026-12-07: 1 to 2283 stars](./charts/dockur-windows-arm.svg)
+![Star history of dockur/windows-arm from 2024-02-05 to 2026-12-08: 1 to 2282 stars](./charts/dockur-windows-arm.svg)
 
-#### qemus/qemu: 2200 ★ (+2)
+#### qemus/qemu: 2199 ★ (-1)
 
-![Star history of qemus/qemu from 2023-05-07 to 2026-12-07: 1 to 2200 stars](./charts/qemus-qemu.svg)
+![Star history of qemus/qemu from 2023-05-07 to 2026-12-08: 1 to 2199 stars](./charts/qemus-qemu.svg)
 
 #### dockur/samba: 844 ★ (0)
 
-![Star history of dockur/samba from 2024-02-09 to 2026-12-07: 1 to 844 stars](./charts/dockur-samba.svg)
+![Star history of dockur/samba from 2024-02-09 to 2026-12-08: 1 to 844 stars](./charts/dockur-samba.svg)
 
 #### dockur/umbrel: 445 ★ (0)
 
-![Star history of dockur/umbrel from 2024-09-26 to 2026-12-07: 1 to 445 stars](./charts/dockur-umbrel.svg)
+![Star history of dockur/umbrel from 2024-09-26 to 2026-12-08: 1 to 445 stars](./charts/dockur-umbrel.svg)
 
 #### dockur/proxmox: 343 ★ (0)
 
-![Star history of dockur/proxmox from 2026-05-27 to 2026-12-07: 1 to 343 stars](./charts/dockur-proxmox.svg)
+![Star history of dockur/proxmox from 2026-05-27 to 2026-12-08: 1 to 343 stars](./charts/dockur-proxmox.svg)
 
 #### dockur/casa: 230 ★ (0)
 
-![Star history of dockur/casa from 2024-11-10 to 2026-12-07: 1 to 230 stars](./charts/dockur-casa.svg)
+![Star history of dockur/casa from 2024-11-10 to 2026-12-08: 1 to 230 stars](./charts/dockur-casa.svg)
 
 #### dockur/tor: 230 ★ (0)
 
-![Star history of dockur/tor from 2023-12-05 to 2026-12-07: 1 to 230 stars](./charts/dockur-tor.svg)
+![Star history of dockur/tor from 2023-12-05 to 2026-12-08: 1 to 230 stars](./charts/dockur-tor.svg)
 
 #### qemus/qemu-arm: 216 ★ (0)
 
-![Star history of qemus/qemu-arm from 2024-02-21 to 2026-12-07: 1 to 216 stars](./charts/qemus-qemu-arm.svg)
+![Star history of qemus/qemu-arm from 2024-02-21 to 2026-12-08: 1 to 216 stars](./charts/qemus-qemu-arm.svg)
 
 #### dockur/dnsmasq: 172 ★ (0)
 
-![Star history of dockur/dnsmasq from 2024-02-29 to 2026-12-07: 1 to 172 stars](./charts/dockur-dnsmasq.svg)
+![Star history of dockur/dnsmasq from 2024-02-29 to 2026-12-08: 1 to 172 stars](./charts/dockur-dnsmasq.svg)
 
-#### qemus/virtiso: 151 ★ (0)
+#### qemus/virtiso: 152 ★ (+1)
 
-![Star history of qemus/virtiso from 2024-01-20 to 2026-12-07: 1 to 151 stars](./charts/qemus-virtiso.svg)
+![Star history of qemus/virtiso from 2024-01-20 to 2026-12-08: 1 to 152 stars](./charts/qemus-virtiso.svg)
 
 #### dockur/portainer-backup: 139 ★ (0)
 
-![Star history of dockur/portainer-backup from 2024-01-18 to 2026-12-07: 1 to 139 stars](./charts/dockur-portainer-backup.svg)
+![Star history of dockur/portainer-backup from 2024-01-18 to 2026-12-08: 1 to 139 stars](./charts/dockur-portainer-backup.svg)
 
 #### dockur/chrony: 120 ★ (0)
 
-![Star history of dockur/chrony from 2023-11-24 to 2026-12-07: 1 to 120 stars](./charts/dockur-chrony.svg)
+![Star history of dockur/chrony from 2023-11-24 to 2026-12-08: 1 to 120 stars](./charts/dockur-chrony.svg)
 
 #### dockur/statping: 78 ★ (0)
 
-![Star history of dockur/statping from 2024-02-09 to 2026-12-07: 1 to 78 stars](./charts/dockur-statping.svg)
+![Star history of dockur/statping from 2024-02-09 to 2026-12-08: 1 to 78 stars](./charts/dockur-statping.svg)
 
 #### qemus/virtiso-whql: 69 ★ (0)
 
-![Star history of qemus/virtiso-whql from 2024-09-25 to 2026-12-07: 1 to 69 stars](./charts/qemus-virtiso-whql.svg)
+![Star history of qemus/virtiso-whql from 2024-09-25 to 2026-12-08: 1 to 69 stars](./charts/qemus-virtiso-whql.svg)
 
-#### qemus/qemu-vmvga: 54 ★ (+1)
+#### qemus/qemu-vmvga: 54 ★ (0)
 
-![Star history of qemus/qemu-vmvga from 2026-09-01 to 2026-12-07: 1 to 54 stars](./charts/qemus-qemu-vmvga.svg)
+![Star history of qemus/qemu-vmvga from 2026-09-01 to 2026-12-08: 1 to 54 stars](./charts/qemus-qemu-vmvga.svg)
 
 #### dockur/munin: 49 ★ (0)
 
-![Star history of dockur/munin from 2023-09-08 to 2026-12-07: 1 to 49 stars](./charts/dockur-munin.svg)
+![Star history of dockur/munin from 2023-09-08 to 2026-12-08: 1 to 49 stars](./charts/dockur-munin.svg)
 
 #### dockur/proxmox-backup: 46 ★ (0)
 
-![Star history of dockur/proxmox-backup from 2026-06-10 to 2026-12-07: 1 to 46 stars](./charts/dockur-proxmox-backup.svg)
+![Star history of dockur/proxmox-backup from 2026-06-10 to 2026-12-08: 1 to 46 stars](./charts/dockur-proxmox-backup.svg)
 
-#### dockur/zima: 44 ★ (+1)
+#### dockur/zima: 44 ★ (0)
 
-![Star history of dockur/zima from 2026-05-25 to 2026-12-07: 1 to 44 stars](./charts/dockur-zima.svg)
+![Star history of dockur/zima from 2026-05-25 to 2026-12-08: 1 to 44 stars](./charts/dockur-zima.svg)
 
 #### qemus/virtiso-arm: 31 ★ (0)
 
-![Star history of qemus/virtiso-arm from 2024-04-30 to 2026-12-07: 1 to 31 stars](./charts/qemus-virtiso-arm.svg)
+![Star history of qemus/virtiso-arm from 2024-04-30 to 2026-12-08: 1 to 31 stars](./charts/qemus-virtiso-arm.svg)
 
 #### qemus/qemu-host: 29 ★ (0)
 
-![Star history of qemus/qemu-host from 2023-05-07 to 2026-12-07: 1 to 29 stars](./charts/qemus-qemu-host.svg)
+![Star history of qemus/qemu-host from 2023-05-07 to 2026-12-08: 1 to 29 stars](./charts/qemus-qemu-host.svg)
 
 #### dockur/lemmy-ui: 23 ★ (0)
 
-![Star history of dockur/lemmy-ui from 2024-02-29 to 2026-12-07: 1 to 23 stars](./charts/dockur-lemmy-ui.svg)
+![Star history of dockur/lemmy-ui from 2024-02-29 to 2026-12-08: 1 to 23 stars](./charts/dockur-lemmy-ui.svg)
 
 #### dockur/proxmox-dm: 22 ★ (0)
 
-![Star history of dockur/proxmox-dm from 2026-06-10 to 2026-12-07: 1 to 22 stars](./charts/dockur-proxmox-dm.svg)
+![Star history of dockur/proxmox-dm from 2026-06-10 to 2026-12-08: 1 to 22 stars](./charts/dockur-proxmox-dm.svg)
 
 #### dockur/strfry: 22 ★ (0)
 
-![Star history of dockur/strfry from 2023-09-02 to 2026-12-07: 1 to 22 stars](./charts/dockur-strfry.svg)
+![Star history of dockur/strfry from 2023-09-02 to 2026-12-08: 1 to 22 stars](./charts/dockur-strfry.svg)
 
 #### dockur/stunnel: 21 ★ (0)
 
-![Star history of dockur/stunnel from 2025-09-28 to 2026-12-07: 1 to 21 stars](./charts/dockur-stunnel.svg)
+![Star history of dockur/stunnel from 2025-09-28 to 2026-12-08: 1 to 21 stars](./charts/dockur-stunnel.svg)
 
 #### dockur/chromeos: 20 ★ (0)
 
-![Star history of dockur/chromeos from 2026-07-13 to 2026-12-07: 1 to 20 stars](./charts/dockur-chromeos.svg)
+![Star history of dockur/chromeos from 2026-07-13 to 2026-12-08: 1 to 20 stars](./charts/dockur-chromeos.svg)
 
 #### qemus/passt: 20 ★ (0)
 
-![Star history of qemus/passt from 2025-10-03 to 2026-12-07: 1 to 20 stars](./charts/qemus-passt.svg)
+![Star history of qemus/passt from 2025-10-03 to 2026-12-08: 1 to 20 stars](./charts/qemus-passt.svg)
 
 #### qemus/virtiso-x86: 20 ★ (0)
 
-![Star history of qemus/virtiso-x86 from 2024-04-30 to 2026-12-07: 1 to 20 stars](./charts/qemus-virtiso-x86.svg)
+![Star history of qemus/virtiso-x86 from 2024-04-30 to 2026-12-08: 1 to 20 stars](./charts/qemus-virtiso-x86.svg)
 
 #### action-pack/gitlab-sync: 19 ★ (0)
 
-![Star history of action-pack/gitlab-sync from 2023-06-08 to 2026-12-07: 1 to 19 stars](./charts/action-pack-gitlab-sync.svg)
+![Star history of action-pack/gitlab-sync from 2023-06-08 to 2026-12-08: 1 to 19 stars](./charts/action-pack-gitlab-sync.svg)
 
-#### dockur/qemu: 16 ★ (+1)
+#### dockur/qemu: 16 ★ (0)
 
-![Star history of dockur/qemu from 2026-06-10 to 2026-12-07: 1 to 16 stars](./charts/dockur-qemu.svg)
+![Star history of dockur/qemu from 2026-06-10 to 2026-12-08: 1 to 16 stars](./charts/dockur-qemu.svg)
 
 #### dockur/proxmox-mail: 15 ★ (0)
 
-![Star history of dockur/proxmox-mail from 2026-07-03 to 2026-12-07: 1 to 15 stars](./charts/dockur-proxmox-mail.svg)
+![Star history of dockur/proxmox-mail from 2026-07-03 to 2026-12-08: 1 to 15 stars](./charts/dockur-proxmox-mail.svg)
 
 #### dockur/lemmy: 14 ★ (0)
 
-![Star history of dockur/lemmy from 2024-03-01 to 2026-12-07: 1 to 14 stars](./charts/dockur-lemmy.svg)
+![Star history of dockur/lemmy from 2024-03-01 to 2026-12-08: 1 to 14 stars](./charts/dockur-lemmy.svg)
 
 #### dobtc/bitcoin: 13 ★ (0)
 
-![Star history of dobtc/bitcoin from 2023-12-12 to 2026-12-07: 1 to 13 stars](./charts/dobtc-bitcoin.svg)
+![Star history of dobtc/bitcoin from 2023-12-12 to 2026-12-08: 1 to 13 stars](./charts/dobtc-bitcoin.svg)
 
 #### qemus/proxmox-backup-arm64: 13 ★ (0)
 
-![Star history of qemus/proxmox-backup-arm64 from 2026-07-01 to 2026-12-07: 1 to 13 stars](./charts/qemus-proxmox-backup-arm64.svg)
+![Star history of qemus/proxmox-backup-arm64 from 2026-07-01 to 2026-12-08: 1 to 13 stars](./charts/qemus-proxmox-backup-arm64.svg)
 
 #### dockur/virtual-dsm: 11 ★ (0)
 
-![Star history of dockur/virtual-dsm from 2026-05-27 to 2026-12-07: 1 to 11 stars](./charts/dockur-virtual-dsm.svg)
+![Star history of dockur/virtual-dsm from 2026-05-27 to 2026-12-08: 1 to 11 stars](./charts/dockur-virtual-dsm.svg)
 
 #### action-pack/increment: 9 ★ (0)
 
-![Star history of action-pack/increment from 2023-11-09 to 2026-12-07: 1 to 9 stars](./charts/action-pack-increment.svg)
+![Star history of action-pack/increment from 2023-11-09 to 2026-12-08: 1 to 9 stars](./charts/action-pack-increment.svg)
 
 #### action-pack/cancel: 8 ★ (0)
 
-![Star history of action-pack/cancel from 2024-06-19 to 2026-12-07: 1 to 8 stars](./charts/action-pack-cancel.svg)
+![Star history of action-pack/cancel from 2024-06-19 to 2026-12-08: 1 to 8 stars](./charts/action-pack-cancel.svg)
 
 #### dockur/piefed: 8 ★ (0)
 
-![Star history of dockur/piefed from 2026-06-10 to 2026-12-07: 1 to 8 stars](./charts/dockur-piefed.svg)
+![Star history of dockur/piefed from 2026-06-10 to 2026-12-08: 1 to 8 stars](./charts/dockur-piefed.svg)
 
 #### qemus/proxmox-datacenter-arm64: 8 ★ (0)
 
-![Star history of qemus/proxmox-datacenter-arm64 from 2026-07-01 to 2026-12-07: 1 to 8 stars](./charts/qemus-proxmox-datacenter-arm64.svg)
+![Star history of qemus/proxmox-datacenter-arm64 from 2026-07-01 to 2026-12-08: 1 to 8 stars](./charts/qemus-proxmox-datacenter-arm64.svg)
 
 #### action-pack/set-secret: 7 ★ (0)
 
-![Star history of action-pack/set-secret from 2023-07-18 to 2026-12-07: 1 to 7 stars](./charts/action-pack-set-secret.svg)
+![Star history of action-pack/set-secret from 2023-07-18 to 2026-12-08: 1 to 7 stars](./charts/action-pack-set-secret.svg)
 
 #### dockur/mdns: 6 ★ (0)
 
-![Star history of dockur/mdns from 2026-07-13 to 2026-12-07: 1 to 6 stars](./charts/dockur-mdns.svg)
+![Star history of dockur/mdns from 2026-07-13 to 2026-12-08: 1 to 6 stars](./charts/dockur-mdns.svg)
 
 #### qemus/qemouse: 6 ★ (0)
 
-![Star history of qemus/qemouse from 2026-08-17 to 2026-12-07: 1 to 6 stars](./charts/qemus-qemouse.svg)
+![Star history of qemus/qemouse from 2026-08-17 to 2026-12-08: 1 to 6 stars](./charts/qemus-qemouse.svg)
 
 #### qemus/qemu-macos: 6 ★ (0)
 
-![Star history of qemus/qemu-macos from 2026-09-06 to 2026-12-07: 1 to 6 stars](./charts/qemus-qemu-macos.svg)
+![Star history of qemus/qemu-macos from 2026-09-06 to 2026-12-08: 1 to 6 stars](./charts/qemus-qemu-macos.svg)
 
 #### dockur/bitcoin: 4 ★ (0)
 
-![Star history of dockur/bitcoin from 2026-06-10 to 2026-12-07: 1 to 4 stars](./charts/dockur-bitcoin.svg)
+![Star history of dockur/bitcoin from 2026-06-10 to 2026-12-08: 1 to 4 stars](./charts/dockur-bitcoin.svg)
 
 #### qemus/boot-logo: 4 ★ (0)
 
-![Star history of qemus/boot-logo from 2026-10-19 to 2026-12-07: 1 to 4 stars](./charts/qemus-boot-logo.svg)
+![Star history of qemus/boot-logo from 2026-10-19 to 2026-12-08: 1 to 4 stars](./charts/qemus-boot-logo.svg)
 
 #### action-pack/valid-xml: 3 ★ (0)
 
-![Star history of action-pack/valid-xml from 2024-05-24 to 2026-12-07: 1 to 3 stars](./charts/action-pack-valid-xml.svg)
+![Star history of action-pack/valid-xml from 2024-05-24 to 2026-12-08: 1 to 3 stars](./charts/action-pack-valid-xml.svg)
 
 #### qemus/proxmox: 3 ★ (0)
 
-![Star history of qemus/proxmox from 2026-06-09 to 2026-12-07: 1 to 3 stars](./charts/qemus-proxmox.svg)
+![Star history of qemus/proxmox from 2026-06-09 to 2026-12-08: 1 to 3 stars](./charts/qemus-proxmox.svg)
 
 #### qemus/proxmox-mail-arm64: 3 ★ (0)
 
-![Star history of qemus/proxmox-mail-arm64 from 2026-07-03 to 2026-12-07: 1 to 3 stars](./charts/qemus-proxmox-mail-arm64.svg)
+![Star history of qemus/proxmox-mail-arm64 from 2026-07-03 to 2026-12-08: 1 to 3 stars](./charts/qemus-proxmox-mail-arm64.svg)
 
 #### action-pack/set-variable: 2 ★ (0)
 
-![Star history of action-pack/set-variable from 2024-08-26 to 2026-12-07: 1 to 2 stars](./charts/action-pack-set-variable.svg)
+![Star history of action-pack/set-variable from 2024-08-26 to 2026-12-08: 1 to 2 stars](./charts/action-pack-set-variable.svg)
 
 #### action-pack/tag-exists: 2 ★ (0)
 
-![Star history of action-pack/tag-exists from 2024-06-15 to 2026-12-07: 1 to 2 stars](./charts/action-pack-tag-exists.svg)
+![Star history of action-pack/tag-exists from 2024-06-15 to 2026-12-08: 1 to 2 stars](./charts/action-pack-tag-exists.svg)
 
 #### qemus/fiano: 2 ★ (0)
 
-![Star history of qemus/fiano from 2025-11-30 to 2026-12-07: 1 to 2 stars](./charts/qemus-fiano.svg)
+![Star history of qemus/fiano from 2025-11-30 to 2026-12-08: 1 to 2 stars](./charts/qemus-fiano.svg)
 
 #### qemus/qemu-bochs: 2 ★ (0)
 
-![Star history of qemus/qemu-bochs from 2026-08-23 to 2026-12-07: 1 to 2 stars](./charts/qemus-qemu-bochs.svg)
+![Star history of qemus/qemu-bochs from 2026-08-23 to 2026-12-08: 1 to 2 stars](./charts/qemus-qemu-bochs.svg)
 
 #### qemus/qemu-windows: 2 ★ (0)
 
-![Star history of qemus/qemu-windows from 2026-09-07 to 2026-12-07: 1 to 2 stars](./charts/qemus-qemu-windows.svg)
+![Star history of qemus/qemu-windows from 2026-09-07 to 2026-12-08: 1 to 2 stars](./charts/qemus-qemu-windows.svg)
 
 #### qemus/virtio-drivers-windows: 2 ★ (0)
 
-![Star history of qemus/virtio-drivers-windows from 2026-08-31 to 2026-12-07: 1 to 2 stars](./charts/qemus-virtio-drivers-windows.svg)
+![Star history of qemus/virtio-drivers-windows from 2026-08-31 to 2026-12-08: 1 to 2 stars](./charts/qemus-virtio-drivers-windows.svg)
 
 #### action-pack/bump: 1 ★ (0)
 
-![Star history of action-pack/bump from 2023-05-23 to 2026-12-07: 1 to 1 stars](./charts/action-pack-bump.svg)
+![Star history of action-pack/bump from 2023-05-23 to 2026-12-08: 1 to 1 stars](./charts/action-pack-bump.svg)
 
 #### action-pack/github-release: 1 ★ (0)
 
-![Star history of action-pack/github-release from 2023-09-08 to 2026-12-07: 1 to 1 stars](./charts/action-pack-github-release.svg)
+![Star history of action-pack/github-release from 2023-09-08 to 2026-12-08: 1 to 1 stars](./charts/action-pack-github-release.svg)
 
 #### action-pack/send-mail: 1 ★ (0)
 
-![Star history of action-pack/send-mail from 2024-05-13 to 2026-12-07: 1 to 1 stars](./charts/action-pack-send-mail.svg)
+![Star history of action-pack/send-mail from 2024-05-13 to 2026-12-08: 1 to 1 stars](./charts/action-pack-send-mail.svg)
 
 #### dobtc/btc-rpc-proxy: 1 ★ (0)
 
-![Star history of dobtc/btc-rpc-proxy from 2024-05-06 to 2026-12-07: 1 to 1 stars](./charts/dobtc-btc-rpc-proxy.svg)
+![Star history of dobtc/btc-rpc-proxy from 2024-05-06 to 2026-12-08: 1 to 1 stars](./charts/dobtc-btc-rpc-proxy.svg)
 
 #### qemus/qemu-render: 1 ★ (0)
 
-![Star history of qemus/qemu-render from 2026-08-23 to 2026-12-07: 1 to 1 stars](./charts/qemus-qemu-render.svg)
+![Star history of qemus/qemu-render from 2026-08-23 to 2026-12-08: 1 to 1 stars](./charts/qemus-qemu-render.svg)
 
 #### qemus/udfread: 1 ★ (0)
 
-![Star history of qemus/udfread from 2026-07-31 to 2026-12-07: 1 to 1 stars](./charts/qemus-udfread.svg)
+![Star history of qemus/udfread from 2026-07-31 to 2026-12-08: 1 to 1 stars](./charts/qemus-udfread.svg)
 
 #### qemus/websocketd: 1 ★ (0)
 
-![Star history of qemus/websocketd from 2026-08-13 to 2026-12-07: 1 to 1 stars](./charts/qemus-websocketd.svg)
+![Star history of qemus/websocketd from 2026-08-13 to 2026-12-08: 1 to 1 stars](./charts/qemus-websocketd.svg)
 
 </details>
 
@@ -273,11 +273,11 @@
 
 | Repositories | Stars | Change | Trend |
 |:-----------|------:|-------:|:-----:|
-| [dockur/windows](https://github.com/dockur/windows) | 54488 | +5 | ⬆️ |
-| [dockur/macos](https://github.com/dockur/macos) | 21915 | +117 | ⬆️ |
-| [vdsm/virtual-dsm](https://github.com/vdsm/virtual-dsm) | 4052 | +3 | ⬆️ |
-| [dockur/windows-arm](https://github.com/dockur/windows-arm) | 2283 | +1 | ⬆️ |
-| [qemus/qemu](https://github.com/qemus/qemu) | 2200 | +2 | ⬆️ |
+| [dockur/windows](https://github.com/dockur/windows) | 54502 | +14 | ⬆️ |
+| [dockur/macos](https://github.com/dockur/macos) | 21954 | +39 | ⬆️ |
+| [vdsm/virtual-dsm](https://github.com/vdsm/virtual-dsm) | 4052 | 0 | ➖ |
+| [dockur/windows-arm](https://github.com/dockur/windows-arm) | 2282 | -1 | ⬇️ |
+| [qemus/qemu](https://github.com/qemus/qemu) | 2199 | -1 | ⬇️ |
 | [dockur/samba](https://github.com/dockur/samba) | 844 | 0 | ➖ |
 | [dockur/umbrel](https://github.com/dockur/umbrel) | 445 | 0 | ➖ |
 | [dockur/proxmox](https://github.com/dockur/proxmox) | 343 | 0 | ➖ |
@@ -285,15 +285,15 @@
 | [dockur/tor](https://github.com/dockur/tor) | 230 | 0 | ➖ |
 | [qemus/qemu-arm](https://github.com/qemus/qemu-arm) | 216 | 0 | ➖ |
 | [dockur/dnsmasq](https://github.com/dockur/dnsmasq) | 172 | 0 | ➖ |
-| [qemus/virtiso](https://github.com/qemus/virtiso) | 151 | 0 | ➖ |
+| [qemus/virtiso](https://github.com/qemus/virtiso) | 152 | +1 | ⬆️ |
 | [dockur/portainer-backup](https://github.com/dockur/portainer-backup) | 139 | 0 | ➖ |
 | [dockur/chrony](https://github.com/dockur/chrony) | 120 | 0 | ➖ |
 | [dockur/statping](https://github.com/dockur/statping) | 78 | 0 | ➖ |
 | [qemus/virtiso-whql](https://github.com/qemus/virtiso-whql) | 69 | 0 | ➖ |
-| [qemus/qemu-vmvga](https://github.com/qemus/qemu-vmvga) | 54 | +1 | ⬆️ |
+| [qemus/qemu-vmvga](https://github.com/qemus/qemu-vmvga) | 54 | 0 | ➖ |
 | [dockur/munin](https://github.com/dockur/munin) | 49 | 0 | ➖ |
 | [dockur/proxmox-backup](https://github.com/dockur/proxmox-backup) | 46 | 0 | ➖ |
-| [dockur/zima](https://github.com/dockur/zima) | 44 | +1 | ⬆️ |
+| [dockur/zima](https://github.com/dockur/zima) | 44 | 0 | ➖ |
 | [qemus/virtiso-arm](https://github.com/qemus/virtiso-arm) | 31 | 0 | ➖ |
 | [qemus/qemu-host](https://github.com/qemus/qemu-host) | 29 | 0 | ➖ |
 | [dockur/lemmy-ui](https://github.com/dockur/lemmy-ui) | 23 | 0 | ➖ |
@@ -304,7 +304,7 @@
 | [qemus/passt](https://github.com/qemus/passt) | 20 | 0 | ➖ |
 | [qemus/virtiso-x86](https://github.com/qemus/virtiso-x86) | 20 | 0 | ➖ |
 | [action-pack/gitlab-sync](https://github.com/action-pack/gitlab-sync) | 19 | 0 | ➖ |
-| [dockur/qemu](https://github.com/dockur/qemu) | 16 | +1 | ⬆️ |
+| [dockur/qemu](https://github.com/dockur/qemu) | 16 | 0 | ➖ |
 | [dockur/proxmox-mail](https://github.com/dockur/proxmox-mail) | 15 | 0 | ➖ |
 | [dockur/lemmy](https://github.com/dockur/lemmy) | 14 | 0 | ➖ |
 | [dobtc/bitcoin](https://github.com/dobtc/bitcoin) | 13 | 0 | ➖ |
@@ -339,26 +339,26 @@
 
 ## Summary
 
-- **Stars gained:** 131
-- **Stars lost:** 0
-- **Net change:** +131
+- **Stars gained:** 54
+- **Stars lost:** 2
+- **Net change:** +52
 
 ## 🔮 Growth Forecast
 
 ### 🚀 Growth Velocity
 
-- **Stars per day:** 129.17
+- **Stars per day:** 45.07
 - **Growth:** +0.1%
-- ~89 days to 100000 ★
+- ~253 days to 100000 ★
 
 **Aggregate Forecast**
 
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
-| Linear Regression | 89115 | 89659 | 90203 | 90747 |
-| Weighted Moving Average | 89066 | 89561 | 90056 | 90551 |
+| Linear Regression | 89165 | 89708 | 90250 | 90793 |
+| Weighted Moving Average | 89119 | 89614 | 90110 | 90606 |
 
-![Growth forecast from 2026-12-07 to 2027-01-04: 88571 stars on 2026-12-07, projected to reach 90747 by Linear Regression, 90551 by Weighted Moving Average](./charts/forecast.svg)
+![Growth forecast from 2026-12-08 to 2027-01-05: 88623 stars on 2026-12-08, projected to reach 90793 by Linear Regression, 90606 by Weighted Moving Average](./charts/forecast.svg)
 
 ### By Repository
 
@@ -369,10 +369,10 @@
 
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
-| Linear Regression | 54831 | 55173 | 55516 | 55858 |
-| Weighted Moving Average | 54777 | 55067 | 55356 | 55645 |
+| Linear Regression | 54844 | 55186 | 55529 | 55871 |
+| Weighted Moving Average | 54791 | 55080 | 55369 | 55658 |
 
-![Growth forecast of dockur/windows from 2026-12-07 to 2027-01-04: 54488 stars on 2026-12-07, projected to reach 55858 by Linear Regression, 55645 by Weighted Moving Average](./charts/forecast-dockur-windows.svg)
+![Growth forecast of dockur/windows from 2026-12-08 to 2027-01-05: 54502 stars on 2026-12-08, projected to reach 55871 by Linear Regression, 55658 by Weighted Moving Average](./charts/forecast-dockur-windows.svg)
 
 </details>
 
@@ -383,10 +383,10 @@
 
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
-| Linear Regression | 22097 | 22278 | 22460 | 22641 |
-| Weighted Moving Average | 22043 | 22170 | 22298 | 22426 |
+| Linear Regression | 22134 | 22314 | 22494 | 22674 |
+| Weighted Moving Average | 22084 | 22214 | 22344 | 22474 |
 
-![Growth forecast of dockur/macos from 2026-12-07 to 2027-01-04: 21915 stars on 2026-12-07, projected to reach 22641 by Linear Regression, 22426 by Weighted Moving Average](./charts/forecast-dockur-macos.svg)
+![Growth forecast of dockur/macos from 2026-12-08 to 2027-01-05: 21954 stars on 2026-12-08, projected to reach 22674 by Linear Regression, 22474 by Weighted Moving Average](./charts/forecast-dockur-macos.svg)
 
 </details>
 
@@ -398,9 +398,9 @@
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
 | Linear Regression | 4072 | 4092 | 4112 | 4132 |
-| Weighted Moving Average | 4068 | 4084 | 4099 | 4115 |
+| Weighted Moving Average | 4068 | 4083 | 4099 | 4115 |
 
-![Growth forecast of vdsm/virtual-dsm from 2026-12-07 to 2027-01-04: 4052 stars on 2026-12-07, projected to reach 4132 by Linear Regression, 4115 by Weighted Moving Average](./charts/forecast-vdsm-virtual-dsm.svg)
+![Growth forecast of vdsm/virtual-dsm from 2026-12-08 to 2027-01-05: 4052 stars on 2026-12-08, projected to reach 4132 by Linear Regression, 4115 by Weighted Moving Average](./charts/forecast-vdsm-virtual-dsm.svg)
 
 </details>
 
@@ -411,10 +411,10 @@
 
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
-| Linear Regression | 2298 | 2313 | 2328 | 2343 |
-| Weighted Moving Average | 2294 | 2305 | 2316 | 2327 |
+| Linear Regression | 2297 | 2312 | 2327 | 2342 |
+| Weighted Moving Average | 2293 | 2304 | 2315 | 2326 |
 
-![Growth forecast of dockur/windows-arm from 2026-12-07 to 2027-01-04: 2283 stars on 2026-12-07, projected to reach 2343 by Linear Regression, 2327 by Weighted Moving Average](./charts/forecast-dockur-windows-arm.svg)
+![Growth forecast of dockur/windows-arm from 2026-12-08 to 2027-01-05: 2282 stars on 2026-12-08, projected to reach 2342 by Linear Regression, 2326 by Weighted Moving Average](./charts/forecast-dockur-windows-arm.svg)
 
 </details>
 
@@ -425,10 +425,10 @@
 
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
-| Linear Regression | 2213 | 2226 | 2239 | 2252 |
-| Weighted Moving Average | 2215 | 2229 | 2244 | 2258 |
+| Linear Regression | 2212 | 2225 | 2238 | 2251 |
+| Weighted Moving Average | 2214 | 2228 | 2243 | 2257 |
 
-![Growth forecast of qemus/qemu from 2026-12-07 to 2027-01-04: 2200 stars on 2026-12-07, projected to reach 2252 by Linear Regression, 2258 by Weighted Moving Average](./charts/forecast-qemus-qemu.svg)
+![Growth forecast of qemus/qemu from 2026-12-08 to 2027-01-05: 2199 stars on 2026-12-08, projected to reach 2251 by Linear Regression, 2257 by Weighted Moving Average](./charts/forecast-qemus-qemu.svg)
 
 </details>
 
@@ -442,7 +442,7 @@
 | Linear Regression | 850 | 857 | 863 | 869 |
 | Weighted Moving Average | 850 | 856 | 862 | 868 |
 
-![Growth forecast of dockur/samba from 2026-12-07 to 2027-01-04: 844 stars on 2026-12-07, projected to reach 869 by Linear Regression, 868 by Weighted Moving Average](./charts/forecast-dockur-samba.svg)
+![Growth forecast of dockur/samba from 2026-12-08 to 2027-01-05: 844 stars on 2026-12-08, projected to reach 869 by Linear Regression, 868 by Weighted Moving Average](./charts/forecast-dockur-samba.svg)
 
 </details>
 
@@ -456,7 +456,7 @@
 | Linear Regression | 448 | 452 | 455 | 459 |
 | Weighted Moving Average | 448 | 451 | 454 | 457 |
 
-![Growth forecast of dockur/umbrel from 2026-12-07 to 2027-01-04: 445 stars on 2026-12-07, projected to reach 459 by Linear Regression, 457 by Weighted Moving Average](./charts/forecast-dockur-umbrel.svg)
+![Growth forecast of dockur/umbrel from 2026-12-08 to 2027-01-05: 445 stars on 2026-12-08, projected to reach 459 by Linear Regression, 457 by Weighted Moving Average](./charts/forecast-dockur-umbrel.svg)
 
 </details>
 
@@ -470,7 +470,7 @@
 | Linear Regression | 350 | 357 | 363 | 370 |
 | Weighted Moving Average | 347 | 352 | 356 | 361 |
 
-![Growth forecast of dockur/proxmox from 2026-12-07 to 2027-01-04: 343 stars on 2026-12-07, projected to reach 370 by Linear Regression, 361 by Weighted Moving Average](./charts/forecast-dockur-proxmox.svg)
+![Growth forecast of dockur/proxmox from 2026-12-08 to 2027-01-05: 343 stars on 2026-12-08, projected to reach 370 by Linear Regression, 361 by Weighted Moving Average](./charts/forecast-dockur-proxmox.svg)
 
 </details>
 
@@ -484,7 +484,7 @@
 | Linear Regression | 232 | 235 | 237 | 239 |
 | Weighted Moving Average | 232 | 234 | 235 | 237 |
 
-![Growth forecast of dockur/casa from 2026-12-07 to 2027-01-04: 230 stars on 2026-12-07, projected to reach 239 by Linear Regression, 237 by Weighted Moving Average](./charts/forecast-dockur-casa.svg)
+![Growth forecast of dockur/casa from 2026-12-08 to 2027-01-05: 230 stars on 2026-12-08, projected to reach 239 by Linear Regression, 237 by Weighted Moving Average](./charts/forecast-dockur-casa.svg)
 
 </details>
 
@@ -498,7 +498,7 @@
 | Linear Regression | 232 | 233 | 235 | 237 |
 | Weighted Moving Average | 232 | 233 | 235 | 236 |
 
-![Growth forecast of dockur/tor from 2026-12-07 to 2027-01-04: 230 stars on 2026-12-07, projected to reach 237 by Linear Regression, 236 by Weighted Moving Average](./charts/forecast-dockur-tor.svg)
+![Growth forecast of dockur/tor from 2026-12-08 to 2027-01-05: 230 stars on 2026-12-08, projected to reach 237 by Linear Regression, 236 by Weighted Moving Average](./charts/forecast-dockur-tor.svg)
 
 </details>
 
@@ -512,7 +512,7 @@
 | Linear Regression | 218 | 219 | 221 | 223 |
 | Weighted Moving Average | 217 | 219 | 220 | 221 |
 
-![Growth forecast of qemus/qemu-arm from 2026-12-07 to 2027-01-04: 216 stars on 2026-12-07, projected to reach 223 by Linear Regression, 221 by Weighted Moving Average](./charts/forecast-qemus-qemu-arm.svg)
+![Growth forecast of qemus/qemu-arm from 2026-12-08 to 2027-01-05: 216 stars on 2026-12-08, projected to reach 223 by Linear Regression, 221 by Weighted Moving Average](./charts/forecast-qemus-qemu-arm.svg)
 
 </details>
 
@@ -526,7 +526,7 @@
 | Linear Regression | 173 | 175 | 176 | 177 |
 | Weighted Moving Average | 173 | 174 | 176 | 177 |
 
-![Growth forecast of dockur/dnsmasq from 2026-12-07 to 2027-01-04: 172 stars on 2026-12-07, projected to reach 177 by Linear Regression, 177 by Weighted Moving Average](./charts/forecast-dockur-dnsmasq.svg)
+![Growth forecast of dockur/dnsmasq from 2026-12-08 to 2027-01-05: 172 stars on 2026-12-08, projected to reach 177 by Linear Regression, 177 by Weighted Moving Average](./charts/forecast-dockur-dnsmasq.svg)
 
 </details>
 
@@ -537,10 +537,10 @@
 
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
-| Linear Regression | 152 | 153 | 154 | 155 |
-| Weighted Moving Average | 152 | 153 | 154 | 156 |
+| Linear Regression | 153 | 154 | 155 | 156 |
+| Weighted Moving Average | 153 | 154 | 155 | 157 |
 
-![Growth forecast of qemus/virtiso from 2026-12-07 to 2027-01-04: 151 stars on 2026-12-07, projected to reach 155 by Linear Regression, 156 by Weighted Moving Average](./charts/forecast-qemus-virtiso.svg)
+![Growth forecast of qemus/virtiso from 2026-12-08 to 2027-01-05: 152 stars on 2026-12-08, projected to reach 156 by Linear Regression, 157 by Weighted Moving Average](./charts/forecast-qemus-virtiso.svg)
 
 </details>
 
@@ -554,7 +554,7 @@
 | Linear Regression | 140 | 141 | 142 | 143 |
 | Weighted Moving Average | 140 | 141 | 142 | 142 |
 
-![Growth forecast of dockur/portainer-backup from 2026-12-07 to 2027-01-04: 139 stars on 2026-12-07, projected to reach 143 by Linear Regression, 142 by Weighted Moving Average](./charts/forecast-dockur-portainer-backup.svg)
+![Growth forecast of dockur/portainer-backup from 2026-12-08 to 2027-01-05: 139 stars on 2026-12-08, projected to reach 143 by Linear Regression, 142 by Weighted Moving Average](./charts/forecast-dockur-portainer-backup.svg)
 
 </details>
 
@@ -568,7 +568,7 @@
 | Linear Regression | 121 | 122 | 123 | 123 |
 | Weighted Moving Average | 121 | 122 | 123 | 123 |
 
-![Growth forecast of dockur/chrony from 2026-12-07 to 2027-01-04: 120 stars on 2026-12-07, projected to reach 123 by Linear Regression, 123 by Weighted Moving Average](./charts/forecast-dockur-chrony.svg)
+![Growth forecast of dockur/chrony from 2026-12-08 to 2027-01-05: 120 stars on 2026-12-08, projected to reach 123 by Linear Regression, 123 by Weighted Moving Average](./charts/forecast-dockur-chrony.svg)
 
 </details>
 
@@ -582,7 +582,7 @@
 | Linear Regression | 79 | 79 | 80 | 80 |
 | Weighted Moving Average | 78 | 79 | 79 | 79 |
 
-![Growth forecast of dockur/statping from 2026-12-07 to 2027-01-04: 78 stars on 2026-12-07, projected to reach 80 by Linear Regression, 79 by Weighted Moving Average](./charts/forecast-dockur-statping.svg)
+![Growth forecast of dockur/statping from 2026-12-08 to 2027-01-05: 78 stars on 2026-12-08, projected to reach 80 by Linear Regression, 79 by Weighted Moving Average](./charts/forecast-dockur-statping.svg)
 
 </details>
 
@@ -596,7 +596,7 @@
 | Linear Regression | 70 | 70 | 71 | 72 |
 | Weighted Moving Average | 70 | 70 | 71 | 71 |
 
-![Growth forecast of qemus/virtiso-whql from 2026-12-07 to 2027-01-04: 69 stars on 2026-12-07, projected to reach 72 by Linear Regression, 71 by Weighted Moving Average](./charts/forecast-qemus-virtiso-whql.svg)
+![Growth forecast of qemus/virtiso-whql from 2026-12-08 to 2027-01-05: 69 stars on 2026-12-08, projected to reach 72 by Linear Regression, 71 by Weighted Moving Average](./charts/forecast-qemus-virtiso-whql.svg)
 
 </details>
 
@@ -610,7 +610,7 @@
 | Linear Regression | 58 | 63 | 67 | 71 |
 | Weighted Moving Average | 58 | 61 | 65 | 69 |
 
-![Growth forecast of qemus/qemu-vmvga from 2026-12-07 to 2027-01-04: 54 stars on 2026-12-07, projected to reach 71 by Linear Regression, 69 by Weighted Moving Average](./charts/forecast-qemus-qemu-vmvga.svg)
+![Growth forecast of qemus/qemu-vmvga from 2026-12-08 to 2027-01-05: 54 stars on 2026-12-08, projected to reach 71 by Linear Regression, 69 by Weighted Moving Average](./charts/forecast-qemus-qemu-vmvga.svg)
 
 </details>
 
@@ -624,7 +624,7 @@
 | Linear Regression | 49 | 50 | 50 | 50 |
 | Weighted Moving Average | 49 | 50 | 50 | 50 |
 
-![Growth forecast of dockur/munin from 2026-12-07 to 2027-01-04: 49 stars on 2026-12-07, projected to reach 50 by Linear Regression, 50 by Weighted Moving Average](./charts/forecast-dockur-munin.svg)
+![Growth forecast of dockur/munin from 2026-12-08 to 2027-01-05: 49 stars on 2026-12-08, projected to reach 50 by Linear Regression, 50 by Weighted Moving Average](./charts/forecast-dockur-munin.svg)
 
 </details>
 
@@ -638,7 +638,7 @@
 | Linear Regression | 48 | 50 | 51 | 53 |
 | Weighted Moving Average | 47 | 49 | 50 | 52 |
 
-![Growth forecast of dockur/proxmox-backup from 2026-12-07 to 2027-01-04: 46 stars on 2026-12-07, projected to reach 53 by Linear Regression, 52 by Weighted Moving Average](./charts/forecast-dockur-proxmox-backup.svg)
+![Growth forecast of dockur/proxmox-backup from 2026-12-08 to 2027-01-05: 46 stars on 2026-12-08, projected to reach 53 by Linear Regression, 52 by Weighted Moving Average](./charts/forecast-dockur-proxmox-backup.svg)
 
 </details>
 
@@ -652,7 +652,7 @@
 | Linear Regression | 45 | 47 | 48 | 49 |
 | Weighted Moving Average | 45 | 46 | 47 | 48 |
 
-![Growth forecast of dockur/zima from 2026-12-07 to 2027-01-04: 44 stars on 2026-12-07, projected to reach 49 by Linear Regression, 48 by Weighted Moving Average](./charts/forecast-dockur-zima.svg)
+![Growth forecast of dockur/zima from 2026-12-08 to 2027-01-05: 44 stars on 2026-12-08, projected to reach 49 by Linear Regression, 48 by Weighted Moving Average](./charts/forecast-dockur-zima.svg)
 
 </details>
 
@@ -663,10 +663,10 @@
 
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
-| Linear Regression | 31 | 32 | 32 | 32 |
+| Linear Regression | 31 | 31 | 32 | 32 |
 | Weighted Moving Average | 31 | 32 | 32 | 32 |
 
-![Growth forecast of qemus/virtiso-arm from 2026-12-07 to 2027-01-04: 31 stars on 2026-12-07, projected to reach 32 by Linear Regression, 32 by Weighted Moving Average](./charts/forecast-qemus-virtiso-arm.svg)
+![Growth forecast of qemus/virtiso-arm from 2026-12-08 to 2027-01-05: 31 stars on 2026-12-08, projected to reach 32 by Linear Regression, 32 by Weighted Moving Average](./charts/forecast-qemus-virtiso-arm.svg)
 
 </details>
 
@@ -680,7 +680,7 @@
 | Linear Regression | 29 | 29 | 30 | 30 |
 | Weighted Moving Average | 29 | 29 | 29 | 30 |
 
-![Growth forecast of qemus/qemu-host from 2026-12-07 to 2027-01-04: 29 stars on 2026-12-07, projected to reach 30 by Linear Regression, 30 by Weighted Moving Average](./charts/forecast-qemus-qemu-host.svg)
+![Growth forecast of qemus/qemu-host from 2026-12-08 to 2027-01-05: 29 stars on 2026-12-08, projected to reach 30 by Linear Regression, 30 by Weighted Moving Average](./charts/forecast-qemus-qemu-host.svg)
 
 </details>
 
@@ -694,7 +694,7 @@
 | Linear Regression | 23 | 23 | 23 | 24 |
 | Weighted Moving Average | 23 | 23 | 23 | 24 |
 
-![Growth forecast of dockur/lemmy-ui from 2026-12-07 to 2027-01-04: 23 stars on 2026-12-07, projected to reach 24 by Linear Regression, 24 by Weighted Moving Average](./charts/forecast-dockur-lemmy-ui.svg)
+![Growth forecast of dockur/lemmy-ui from 2026-12-08 to 2027-01-05: 23 stars on 2026-12-08, projected to reach 24 by Linear Regression, 24 by Weighted Moving Average](./charts/forecast-dockur-lemmy-ui.svg)
 
 </details>
 
@@ -708,7 +708,7 @@
 | Linear Regression | 23 | 24 | 25 | 25 |
 | Weighted Moving Average | 23 | 23 | 24 | 24 |
 
-![Growth forecast of dockur/proxmox-dm from 2026-12-07 to 2027-01-04: 22 stars on 2026-12-07, projected to reach 25 by Linear Regression, 24 by Weighted Moving Average](./charts/forecast-dockur-proxmox-dm.svg)
+![Growth forecast of dockur/proxmox-dm from 2026-12-08 to 2027-01-05: 22 stars on 2026-12-08, projected to reach 25 by Linear Regression, 24 by Weighted Moving Average](./charts/forecast-dockur-proxmox-dm.svg)
 
 </details>
 
@@ -722,7 +722,7 @@
 | Linear Regression | 22 | 22 | 22 | 23 |
 | Weighted Moving Average | 22 | 22 | 22 | 23 |
 
-![Growth forecast of dockur/strfry from 2026-12-07 to 2027-01-04: 22 stars on 2026-12-07, projected to reach 23 by Linear Regression, 23 by Weighted Moving Average](./charts/forecast-dockur-strfry.svg)
+![Growth forecast of dockur/strfry from 2026-12-08 to 2027-01-05: 22 stars on 2026-12-08, projected to reach 23 by Linear Regression, 23 by Weighted Moving Average](./charts/forecast-dockur-strfry.svg)
 
 </details>
 
@@ -736,7 +736,7 @@
 | Linear Regression | 21 | 22 | 22 | 22 |
 | Weighted Moving Average | 21 | 22 | 22 | 22 |
 
-![Growth forecast of dockur/stunnel from 2026-12-07 to 2027-01-04: 21 stars on 2026-12-07, projected to reach 22 by Linear Regression, 22 by Weighted Moving Average](./charts/forecast-dockur-stunnel.svg)
+![Growth forecast of dockur/stunnel from 2026-12-08 to 2027-01-05: 21 stars on 2026-12-08, projected to reach 22 by Linear Regression, 22 by Weighted Moving Average](./charts/forecast-dockur-stunnel.svg)
 
 </details>
 
@@ -750,7 +750,7 @@
 | Linear Regression | 21 | 22 | 22 | 23 |
 | Weighted Moving Average | 21 | 22 | 23 | 23 |
 
-![Growth forecast of dockur/chromeos from 2026-12-07 to 2027-01-04: 20 stars on 2026-12-07, projected to reach 23 by Linear Regression, 23 by Weighted Moving Average](./charts/forecast-dockur-chromeos.svg)
+![Growth forecast of dockur/chromeos from 2026-12-08 to 2027-01-05: 20 stars on 2026-12-08, projected to reach 23 by Linear Regression, 23 by Weighted Moving Average](./charts/forecast-dockur-chromeos.svg)
 
 </details>
 
@@ -764,7 +764,7 @@
 | Linear Regression | 20 | 21 | 21 | 21 |
 | Weighted Moving Average | 20 | 21 | 21 | 21 |
 
-![Growth forecast of qemus/passt from 2026-12-07 to 2027-01-04: 20 stars on 2026-12-07, projected to reach 21 by Linear Regression, 21 by Weighted Moving Average](./charts/forecast-qemus-passt.svg)
+![Growth forecast of qemus/passt from 2026-12-08 to 2027-01-05: 20 stars on 2026-12-08, projected to reach 21 by Linear Regression, 21 by Weighted Moving Average](./charts/forecast-qemus-passt.svg)
 
 </details>
 
@@ -778,7 +778,7 @@
 | Linear Regression | 20 | 20 | 20 | 21 |
 | Weighted Moving Average | 20 | 20 | 20 | 21 |
 
-![Growth forecast of qemus/virtiso-x86 from 2026-12-07 to 2027-01-04: 20 stars on 2026-12-07, projected to reach 21 by Linear Regression, 21 by Weighted Moving Average](./charts/forecast-qemus-virtiso-x86.svg)
+![Growth forecast of qemus/virtiso-x86 from 2026-12-08 to 2027-01-05: 20 stars on 2026-12-08, projected to reach 21 by Linear Regression, 21 by Weighted Moving Average](./charts/forecast-qemus-virtiso-x86.svg)
 
 </details>
 
@@ -792,7 +792,7 @@
 | Linear Regression | 19 | 19 | 19 | 19 |
 | Weighted Moving Average | 19 | 19 | 19 | 19 |
 
-![Growth forecast of action-pack/gitlab-sync from 2026-12-07 to 2027-01-04: 19 stars on 2026-12-07, projected to reach 19 by Linear Regression, 19 by Weighted Moving Average](./charts/forecast-action-pack-gitlab-sync.svg)
+![Growth forecast of action-pack/gitlab-sync from 2026-12-08 to 2027-01-05: 19 stars on 2026-12-08, projected to reach 19 by Linear Regression, 19 by Weighted Moving Average](./charts/forecast-action-pack-gitlab-sync.svg)
 
 </details>
 
@@ -806,7 +806,7 @@
 | Linear Regression | 17 | 17 | 18 | 18 |
 | Weighted Moving Average | 17 | 17 | 18 | 18 |
 
-![Growth forecast of dockur/qemu from 2026-12-07 to 2027-01-04: 16 stars on 2026-12-07, projected to reach 18 by Linear Regression, 18 by Weighted Moving Average](./charts/forecast-dockur-qemu.svg)
+![Growth forecast of dockur/qemu from 2026-12-08 to 2027-01-05: 16 stars on 2026-12-08, projected to reach 18 by Linear Regression, 18 by Weighted Moving Average](./charts/forecast-dockur-qemu.svg)
 
 </details>
 
@@ -818,9 +818,9 @@
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
 | Linear Regression | 16 | 16 | 17 | 17 |
-| Weighted Moving Average | 16 | 16 | 17 | 17 |
+| Weighted Moving Average | 15 | 16 | 16 | 17 |
 
-![Growth forecast of dockur/proxmox-mail from 2026-12-07 to 2027-01-04: 15 stars on 2026-12-07, projected to reach 17 by Linear Regression, 17 by Weighted Moving Average](./charts/forecast-dockur-proxmox-mail.svg)
+![Growth forecast of dockur/proxmox-mail from 2026-12-08 to 2027-01-05: 15 stars on 2026-12-08, projected to reach 17 by Linear Regression, 17 by Weighted Moving Average](./charts/forecast-dockur-proxmox-mail.svg)
 
 </details>
 
@@ -834,7 +834,7 @@
 | Linear Regression | 14 | 14 | 14 | 14 |
 | Weighted Moving Average | 14 | 14 | 14 | 14 |
 
-![Growth forecast of dockur/lemmy from 2026-12-07 to 2027-01-04: 14 stars on 2026-12-07, projected to reach 14 by Linear Regression, 14 by Weighted Moving Average](./charts/forecast-dockur-lemmy.svg)
+![Growth forecast of dockur/lemmy from 2026-12-08 to 2027-01-05: 14 stars on 2026-12-08, projected to reach 14 by Linear Regression, 14 by Weighted Moving Average](./charts/forecast-dockur-lemmy.svg)
 
 </details>
 
@@ -848,7 +848,7 @@
 | Linear Regression | 13 | 13 | 13 | 13 |
 | Weighted Moving Average | 13 | 13 | 13 | 13 |
 
-![Growth forecast of dobtc/bitcoin from 2026-12-07 to 2027-01-04: 13 stars on 2026-12-07, projected to reach 13 by Linear Regression, 13 by Weighted Moving Average](./charts/forecast-dobtc-bitcoin.svg)
+![Growth forecast of dobtc/bitcoin from 2026-12-08 to 2027-01-05: 13 stars on 2026-12-08, projected to reach 13 by Linear Regression, 13 by Weighted Moving Average](./charts/forecast-dobtc-bitcoin.svg)
 
 </details>
 
@@ -862,7 +862,7 @@
 | Linear Regression | 13 | 14 | 14 | 14 |
 | Weighted Moving Average | 13 | 14 | 14 | 14 |
 
-![Growth forecast of qemus/proxmox-backup-arm64 from 2026-12-07 to 2027-01-04: 13 stars on 2026-12-07, projected to reach 14 by Linear Regression, 14 by Weighted Moving Average](./charts/forecast-qemus-proxmox-backup-arm64.svg)
+![Growth forecast of qemus/proxmox-backup-arm64 from 2026-12-08 to 2027-01-05: 13 stars on 2026-12-08, projected to reach 14 by Linear Regression, 14 by Weighted Moving Average](./charts/forecast-qemus-proxmox-backup-arm64.svg)
 
 </details>
 
@@ -876,7 +876,7 @@
 | Linear Regression | 11 | 12 | 12 | 12 |
 | Weighted Moving Average | 11 | 11 | 12 | 12 |
 
-![Growth forecast of dockur/virtual-dsm from 2026-12-07 to 2027-01-04: 11 stars on 2026-12-07, projected to reach 12 by Linear Regression, 12 by Weighted Moving Average](./charts/forecast-dockur-virtual-dsm.svg)
+![Growth forecast of dockur/virtual-dsm from 2026-12-08 to 2027-01-05: 11 stars on 2026-12-08, projected to reach 12 by Linear Regression, 12 by Weighted Moving Average](./charts/forecast-dockur-virtual-dsm.svg)
 
 </details>
 
@@ -890,7 +890,7 @@
 | Linear Regression | 9 | 9 | 9 | 9 |
 | Weighted Moving Average | 9 | 9 | 9 | 9 |
 
-![Growth forecast of action-pack/increment from 2026-12-07 to 2027-01-04: 9 stars on 2026-12-07, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-action-pack-increment.svg)
+![Growth forecast of action-pack/increment from 2026-12-08 to 2027-01-05: 9 stars on 2026-12-08, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-action-pack-increment.svg)
 
 </details>
 
@@ -904,7 +904,7 @@
 | Linear Regression | 8 | 8 | 8 | 8 |
 | Weighted Moving Average | 8 | 8 | 8 | 8 |
 
-![Growth forecast of action-pack/cancel from 2026-12-07 to 2027-01-04: 8 stars on 2026-12-07, projected to reach 8 by Linear Regression, 8 by Weighted Moving Average](./charts/forecast-action-pack-cancel.svg)
+![Growth forecast of action-pack/cancel from 2026-12-08 to 2027-01-05: 8 stars on 2026-12-08, projected to reach 8 by Linear Regression, 8 by Weighted Moving Average](./charts/forecast-action-pack-cancel.svg)
 
 </details>
 
@@ -918,7 +918,7 @@
 | Linear Regression | 8 | 9 | 9 | 9 |
 | Weighted Moving Average | 8 | 8 | 9 | 9 |
 
-![Growth forecast of dockur/piefed from 2026-12-07 to 2027-01-04: 8 stars on 2026-12-07, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-dockur-piefed.svg)
+![Growth forecast of dockur/piefed from 2026-12-08 to 2027-01-05: 8 stars on 2026-12-08, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-dockur-piefed.svg)
 
 </details>
 
@@ -932,7 +932,7 @@
 | Linear Regression | 8 | 8 | 9 | 9 |
 | Weighted Moving Average | 8 | 8 | 9 | 9 |
 
-![Growth forecast of qemus/proxmox-datacenter-arm64 from 2026-12-07 to 2027-01-04: 8 stars on 2026-12-07, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-qemus-proxmox-datacenter-arm64.svg)
+![Growth forecast of qemus/proxmox-datacenter-arm64 from 2026-12-08 to 2027-01-05: 8 stars on 2026-12-08, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-qemus-proxmox-datacenter-arm64.svg)
 
 </details>
 
@@ -946,7 +946,7 @@
 | Linear Regression | 7 | 7 | 7 | 7 |
 | Weighted Moving Average | 7 | 7 | 7 | 7 |
 
-![Growth forecast of action-pack/set-secret from 2026-12-07 to 2027-01-04: 7 stars on 2026-12-07, projected to reach 7 by Linear Regression, 7 by Weighted Moving Average](./charts/forecast-action-pack-set-secret.svg)
+![Growth forecast of action-pack/set-secret from 2026-12-08 to 2027-01-05: 7 stars on 2026-12-08, projected to reach 7 by Linear Regression, 7 by Weighted Moving Average](./charts/forecast-action-pack-set-secret.svg)
 
 </details>
 
@@ -960,7 +960,7 @@
 | Linear Regression | 6 | 6 | 7 | 7 |
 | Weighted Moving Average | 6 | 6 | 7 | 7 |
 
-![Growth forecast of dockur/mdns from 2026-12-07 to 2027-01-04: 6 stars on 2026-12-07, projected to reach 7 by Linear Regression, 7 by Weighted Moving Average](./charts/forecast-dockur-mdns.svg)
+![Growth forecast of dockur/mdns from 2026-12-08 to 2027-01-05: 6 stars on 2026-12-08, projected to reach 7 by Linear Regression, 7 by Weighted Moving Average](./charts/forecast-dockur-mdns.svg)
 
 </details>
 
@@ -974,7 +974,7 @@
 | Linear Regression | 6 | 7 | 7 | 7 |
 | Weighted Moving Average | 6 | 7 | 7 | 7 |
 
-![Growth forecast of qemus/qemouse from 2026-12-07 to 2027-01-04: 6 stars on 2026-12-07, projected to reach 7 by Linear Regression, 7 by Weighted Moving Average](./charts/forecast-qemus-qemouse.svg)
+![Growth forecast of qemus/qemouse from 2026-12-08 to 2027-01-05: 6 stars on 2026-12-08, projected to reach 7 by Linear Regression, 7 by Weighted Moving Average](./charts/forecast-qemus-qemouse.svg)
 
 </details>
 
@@ -988,7 +988,7 @@
 | Linear Regression | 6 | 7 | 7 | 7 |
 | Weighted Moving Average | 6 | 7 | 7 | 8 |
 
-![Growth forecast of qemus/qemu-macos from 2026-12-07 to 2027-01-04: 6 stars on 2026-12-07, projected to reach 7 by Linear Regression, 8 by Weighted Moving Average](./charts/forecast-qemus-qemu-macos.svg)
+![Growth forecast of qemus/qemu-macos from 2026-12-08 to 2027-01-05: 6 stars on 2026-12-08, projected to reach 7 by Linear Regression, 8 by Weighted Moving Average](./charts/forecast-qemus-qemu-macos.svg)
 
 </details>
 
@@ -1002,7 +1002,7 @@
 | Linear Regression | 4 | 4 | 4 | 4 |
 | Weighted Moving Average | 4 | 4 | 4 | 5 |
 
-![Growth forecast of dockur/bitcoin from 2026-12-07 to 2027-01-04: 4 stars on 2026-12-07, projected to reach 4 by Linear Regression, 5 by Weighted Moving Average](./charts/forecast-dockur-bitcoin.svg)
+![Growth forecast of dockur/bitcoin from 2026-12-08 to 2027-01-05: 4 stars on 2026-12-08, projected to reach 4 by Linear Regression, 5 by Weighted Moving Average](./charts/forecast-dockur-bitcoin.svg)
 
 </details>
 
@@ -1014,9 +1014,9 @@
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
 | Linear Regression | 4 | 5 | 5 | 6 |
-| Weighted Moving Average | 5 | 5 | 6 | 6 |
+| Weighted Moving Average | 4 | 5 | 5 | 6 |
 
-![Growth forecast of qemus/boot-logo from 2026-12-07 to 2027-01-04: 4 stars on 2026-12-07, projected to reach 6 by Linear Regression, 6 by Weighted Moving Average](./charts/forecast-qemus-boot-logo.svg)
+![Growth forecast of qemus/boot-logo from 2026-12-08 to 2027-01-05: 4 stars on 2026-12-08, projected to reach 6 by Linear Regression, 6 by Weighted Moving Average](./charts/forecast-qemus-boot-logo.svg)
 
 </details>
 
@@ -1030,7 +1030,7 @@
 | Linear Regression | 3 | 3 | 3 | 3 |
 | Weighted Moving Average | 3 | 3 | 3 | 3 |
 
-![Growth forecast of action-pack/valid-xml from 2026-12-07 to 2027-01-04: 3 stars on 2026-12-07, projected to reach 3 by Linear Regression, 3 by Weighted Moving Average](./charts/forecast-action-pack-valid-xml.svg)
+![Growth forecast of action-pack/valid-xml from 2026-12-08 to 2027-01-05: 3 stars on 2026-12-08, projected to reach 3 by Linear Regression, 3 by Weighted Moving Average](./charts/forecast-action-pack-valid-xml.svg)
 
 </details>
 
@@ -1044,7 +1044,7 @@
 | Linear Regression | 3 | 3 | 3 | 3 |
 | Weighted Moving Average | 3 | 3 | 3 | 3 |
 
-![Growth forecast of qemus/proxmox from 2026-12-07 to 2027-01-04: 3 stars on 2026-12-07, projected to reach 3 by Linear Regression, 3 by Weighted Moving Average](./charts/forecast-qemus-proxmox.svg)
+![Growth forecast of qemus/proxmox from 2026-12-08 to 2027-01-05: 3 stars on 2026-12-08, projected to reach 3 by Linear Regression, 3 by Weighted Moving Average](./charts/forecast-qemus-proxmox.svg)
 
 </details>
 
@@ -1058,7 +1058,7 @@
 | Linear Regression | 3 | 3 | 3 | 3 |
 | Weighted Moving Average | 3 | 3 | 3 | 3 |
 
-![Growth forecast of qemus/proxmox-mail-arm64 from 2026-12-07 to 2027-01-04: 3 stars on 2026-12-07, projected to reach 3 by Linear Regression, 3 by Weighted Moving Average](./charts/forecast-qemus-proxmox-mail-arm64.svg)
+![Growth forecast of qemus/proxmox-mail-arm64 from 2026-12-08 to 2027-01-05: 3 stars on 2026-12-08, projected to reach 3 by Linear Regression, 3 by Weighted Moving Average](./charts/forecast-qemus-proxmox-mail-arm64.svg)
 
 </details>
 
@@ -1072,7 +1072,7 @@
 | Linear Regression | 2 | 2 | 2 | 2 |
 | Weighted Moving Average | 2 | 2 | 2 | 2 |
 
-![Growth forecast of action-pack/set-variable from 2026-12-07 to 2027-01-04: 2 stars on 2026-12-07, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-action-pack-set-variable.svg)
+![Growth forecast of action-pack/set-variable from 2026-12-08 to 2027-01-05: 2 stars on 2026-12-08, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-action-pack-set-variable.svg)
 
 </details>
 
@@ -1086,7 +1086,7 @@
 | Linear Regression | 2 | 2 | 2 | 2 |
 | Weighted Moving Average | 2 | 2 | 2 | 2 |
 
-![Growth forecast of action-pack/tag-exists from 2026-12-07 to 2027-01-04: 2 stars on 2026-12-07, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-action-pack-tag-exists.svg)
+![Growth forecast of action-pack/tag-exists from 2026-12-08 to 2027-01-05: 2 stars on 2026-12-08, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-action-pack-tag-exists.svg)
 
 </details>
 
@@ -1100,7 +1100,7 @@
 | Linear Regression | 2 | 2 | 2 | 2 |
 | Weighted Moving Average | 2 | 2 | 2 | 2 |
 
-![Growth forecast of qemus/fiano from 2026-12-07 to 2027-01-04: 2 stars on 2026-12-07, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-fiano.svg)
+![Growth forecast of qemus/fiano from 2026-12-08 to 2027-01-05: 2 stars on 2026-12-08, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-fiano.svg)
 
 </details>
 
@@ -1114,7 +1114,7 @@
 | Linear Regression | 2 | 2 | 2 | 2 |
 | Weighted Moving Average | 2 | 2 | 2 | 2 |
 
-![Growth forecast of qemus/qemu-bochs from 2026-12-07 to 2027-01-04: 2 stars on 2026-12-07, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-qemu-bochs.svg)
+![Growth forecast of qemus/qemu-bochs from 2026-12-08 to 2027-01-05: 2 stars on 2026-12-08, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-qemu-bochs.svg)
 
 </details>
 
@@ -1128,7 +1128,7 @@
 | Linear Regression | 2 | 2 | 2 | 2 |
 | Weighted Moving Average | 2 | 2 | 2 | 2 |
 
-![Growth forecast of qemus/qemu-windows from 2026-12-07 to 2027-01-04: 2 stars on 2026-12-07, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-qemu-windows.svg)
+![Growth forecast of qemus/qemu-windows from 2026-12-08 to 2027-01-05: 2 stars on 2026-12-08, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-qemu-windows.svg)
 
 </details>
 
@@ -1142,7 +1142,7 @@
 | Linear Regression | 2 | 2 | 2 | 2 |
 | Weighted Moving Average | 2 | 2 | 2 | 2 |
 
-![Growth forecast of qemus/virtio-drivers-windows from 2026-12-07 to 2027-01-04: 2 stars on 2026-12-07, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-virtio-drivers-windows.svg)
+![Growth forecast of qemus/virtio-drivers-windows from 2026-12-08 to 2027-01-05: 2 stars on 2026-12-08, projected to reach 2 by Linear Regression, 2 by Weighted Moving Average](./charts/forecast-qemus-virtio-drivers-windows.svg)
 
 </details>
 
@@ -1156,7 +1156,7 @@
 | Linear Regression | 1 | 1 | 1 | 1 |
 | Weighted Moving Average | 1 | 1 | 1 | 1 |
 
-![Growth forecast of action-pack/bump from 2026-12-07 to 2027-01-04: 1 stars on 2026-12-07, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-action-pack-bump.svg)
+![Growth forecast of action-pack/bump from 2026-12-08 to 2027-01-05: 1 stars on 2026-12-08, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-action-pack-bump.svg)
 
 </details>
 
@@ -1170,7 +1170,7 @@
 | Linear Regression | 1 | 1 | 1 | 1 |
 | Weighted Moving Average | 1 | 1 | 1 | 1 |
 
-![Growth forecast of action-pack/github-release from 2026-12-07 to 2027-01-04: 1 stars on 2026-12-07, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-action-pack-github-release.svg)
+![Growth forecast of action-pack/github-release from 2026-12-08 to 2027-01-05: 1 stars on 2026-12-08, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-action-pack-github-release.svg)
 
 </details>
 
@@ -1184,7 +1184,7 @@
 | Linear Regression | 1 | 1 | 1 | 1 |
 | Weighted Moving Average | 1 | 1 | 1 | 1 |
 
-![Growth forecast of action-pack/send-mail from 2026-12-07 to 2027-01-04: 1 stars on 2026-12-07, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-action-pack-send-mail.svg)
+![Growth forecast of action-pack/send-mail from 2026-12-08 to 2027-01-05: 1 stars on 2026-12-08, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-action-pack-send-mail.svg)
 
 </details>
 
@@ -1198,7 +1198,7 @@
 | Linear Regression | 1 | 1 | 1 | 1 |
 | Weighted Moving Average | 1 | 1 | 1 | 1 |
 
-![Growth forecast of dobtc/btc-rpc-proxy from 2026-12-07 to 2027-01-04: 1 stars on 2026-12-07, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-dobtc-btc-rpc-proxy.svg)
+![Growth forecast of dobtc/btc-rpc-proxy from 2026-12-08 to 2027-01-05: 1 stars on 2026-12-08, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-dobtc-btc-rpc-proxy.svg)
 
 </details>
 
@@ -1212,7 +1212,7 @@
 | Linear Regression | 1 | 1 | 1 | 1 |
 | Weighted Moving Average | 1 | 1 | 1 | 1 |
 
-![Growth forecast of qemus/qemu-render from 2026-12-07 to 2027-01-04: 1 stars on 2026-12-07, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-qemus-qemu-render.svg)
+![Growth forecast of qemus/qemu-render from 2026-12-08 to 2027-01-05: 1 stars on 2026-12-08, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-qemus-qemu-render.svg)
 
 </details>
 
@@ -1226,7 +1226,7 @@
 | Linear Regression | 1 | 1 | 1 | 1 |
 | Weighted Moving Average | 1 | 1 | 1 | 1 |
 
-![Growth forecast of qemus/udfread from 2026-12-07 to 2027-01-04: 1 stars on 2026-12-07, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-qemus-udfread.svg)
+![Growth forecast of qemus/udfread from 2026-12-08 to 2027-01-05: 1 stars on 2026-12-08, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-qemus-udfread.svg)
 
 </details>
 
@@ -1240,12 +1240,12 @@
 | Linear Regression | 1 | 1 | 1 | 1 |
 | Weighted Moving Average | 1 | 1 | 1 | 1 |
 
-![Growth forecast of qemus/websocketd from 2026-12-07 to 2027-01-04: 1 stars on 2026-12-07, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-qemus-websocketd.svg)
+![Growth forecast of qemus/websocketd from 2026-12-08 to 2027-01-05: 1 stars on 2026-12-08, projected to reach 1 by Linear Regression, 1 by Weighted Moving Average](./charts/forecast-qemus-websocketd.svg)
 
 </details>
 
 ---
-*Generated by [GitHub Star Tracker](https://github.com/fbuireu/github-star-tracker) on 2026-12-07T06:02:31.316Z*
+*Generated by [GitHub Star Tracker](https://github.com/fbuireu/github-star-tracker) on 2026-12-08T09:44:19.128Z*
 <div align="center">
 
 *Made with 🤘 by [Ferran Buireu](https://github.com/fbuireu)*
